@@ -1,0 +1,27 @@
+{
+  "name": "bbc-scraper",
+  "version": "1.0.0",
+  "description": "News scraper from BBC website",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DDianovMD/bbc-scraper.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DDianovMD/bbc-scraper/issues"
+  },
+  "homepage": "https://github.com/DDianovMD/bbc-scraper#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "@types/node": "^26.0.0",
+    "typescript": "^6.0.3"
+  }
+}
